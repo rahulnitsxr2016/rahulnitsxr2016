@@ -7,6 +7,8 @@
 **Global SRE Lead — IBM Quantum**
 
 [![GitHub](https://img.shields.io/badge/GitHub-rahulnitsxr2016-181717?style=for-the-badge&logo=github)](https://github.com/rahulnitsxr2016)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-sharma-118207155/)
+[![IBM Research](https://img.shields.io/badge/IBM-Research%20Profile-052FAD?style=for-the-badge&logo=ibm&logoColor=white)](https://research.ibm.com/people/rahul-sharma)
 [![Focus](https://img.shields.io/badge/FOCUS-Distributed%20Systems-2563EB?style=for-the-badge)](#domains-i-work-across)
 [![Building](https://img.shields.io/badge/BUILDING-AI%20%26%20Infrastructure-0F766E?style=for-the-badge)](#questions-im-exploring)
 
@@ -79,9 +81,14 @@ I am building this portfolio around real engineering artefacts: implementations,
 
 ## Professional journey
 
-- **Global SRE Lead — IBM Quantum**
-- Infrastructure and engineering experience, including work in the **Infosys–NVIDIA Center of Excellence**
-- **NIT Srinagar** — Electronics and Communication Engineering
+| | Professional journey | Focus |
+| :--- | :--- | :--- |
+| **IBM Research** | [Global SRE Lead — IBM Quantum](https://research.ibm.com/people/rahul-sharma) | Quantum software reliability · Technical leadership |
+| **VMware** | Engineering experience | Distributed systems · Infrastructure |
+| **Infosys** | Infosys–NVIDIA Center of Excellence | Infrastructure engineering |
+| **NIT Srinagar** | B.Tech, Electronics and Communication Engineering | Engineering foundations |
+
+[Full professional experience on LinkedIn](https://www.linkedin.com/in/rahul-sharma-118207155/)
 
 ## Questions I'm exploring
 
