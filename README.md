@@ -16,7 +16,7 @@
 
 ---
 
-I am an engineer by instinct and a reliability leader by responsibility.
+I am an engineer by instinct and a reliability leader by responsibility. Over eight years, my work has spanned cloud platforms, distributed infrastructure, high-performance computing and quantum systems. At IBM Quantum, I lead global reliability engineering, automation and live-site operations for mission-critical compute backends.
 
 I like getting beneath the abstraction: reading the implementation, following a request across service boundaries, understanding why a system behaves the way it does, and finding the smallest correct change that makes it better. I care about elegant code, explicit contracts, sound abstractions, performance under pressure and the operational consequences of every design decision.
 
@@ -25,23 +25,6 @@ That instinct scales from a function to a fleet.
 I work on the difficult intersection of **software engineering, distributed systems and production reliability**—where concurrency, partial failure, dependency graphs, capacity constraints and human decisions meet. My focus is not simply keeping systems alive. It is engineering platforms whose behaviour can be reasoned about, whose failure modes are understood, and whose reliability improves as they scale.
 
 I believe the strongest technical leaders never lose touch with the code. They set direction, challenge architecture, raise engineering standards and stay close enough to implementation to know when the elegant diagram and the running system disagree.
-
-<div align="center">
-
-## &lt; Engineering telemetry /&gt;
-
-<a href="https://github.com/rahulnitsxr2016">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rahulnitsxr2016&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/rahulnitsxr2016">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulnitsxr2016&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
-</a>
-
-<a href="https://github.com/rahulnitsxr2016">
-  <img width="70%" src="https://streak-stats.demolab.com?user=rahulnitsxr2016&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</a>
-
-</div>
 
 ---
 
@@ -61,7 +44,7 @@ I believe the strongest technical leaders never lose touch with the code. They s
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=go,python,java,cpp,bash,linux,kubernetes,docker,terraform,prometheus,grafana,github,git&perline=7" alt="Technology stack icons" />
+<img src="https://skillicons.dev/icons?i=python,bash,linux,kubernetes,docker,grafana,azure,git&perline=8" alt="Technology stack icons" />
 
 </div>
 
@@ -69,8 +52,8 @@ I believe the strongest technical leaders never lose touch with the code. They s
 - **Site reliability engineering:** SLOs, error budgets, incident command, capacity and operational readiness
 - **Cloud-native platforms:** Kubernetes, service orchestration and production infrastructure
 - **Observability:** metrics, logs, traces, instrumentation and signal quality
-- **AI infrastructure:** inference reliability, GPU platforms, performance and scalable serving
-- **Agent security:** runtime governance, control planes and trustworthy automation
+- **HPC and AI infrastructure:** distributed compute reliability, performance and operational automation
+- **Cloud and delivery:** IBM Cloud, VMware Cloud, CI/CD and Azure DevOps
 - **Quantum systems:** reliability engineering for cloud-delivered quantum services
 
 ## Selected work
@@ -83,12 +66,17 @@ I am building this portfolio around real engineering artefacts: implementations,
 
 | | Professional journey | Focus |
 | :--- | :--- | :--- |
-| **IBM Research** | [Global SRE Lead — IBM Quantum](https://research.ibm.com/people/rahul-sharma) | Quantum software reliability · Technical leadership |
-| **VMware** | Engineering experience | Distributed systems · Infrastructure |
-| **Infosys** | Infosys–NVIDIA Center of Excellence | Infrastructure engineering |
+| **IBM Research** | [Global SRE Lead — IBM Quantum](https://research.ibm.com/people/rahul-sharma) · Nov 2023–Present | HPC, quantum and AI infrastructure · SLO governance · Incident command · Automation |
+| **VMware** | Site Reliability Engineer — MTS2 · Jan 2023–Oct 2023 | Failure injection · Auto-remediation · Service reliability |
+| **SITA** | Associate Specialist — SRE · Nov 2021–Jan 2023 | Cloud and on-prem infrastructure · OS patching · CI/CD |
+| **Infosys** | Technology Analyst · Dec 2018–Nov 2021 | DevOps transformation · Docker · Kubernetes · Infosys–NVIDIA CoE |
 | **NIT Srinagar** | B.Tech, Electronics and Communication Engineering | Engineering foundations |
 
 [Full professional experience on LinkedIn](https://www.linkedin.com/in/rahul-sharma-118207155/)
+
+## Professional certification
+
+![IBM Certified](https://img.shields.io/badge/IBM%20Certified-Professional%20SRE%20Cloud%20v2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 
 ## Questions I'm exploring
 
