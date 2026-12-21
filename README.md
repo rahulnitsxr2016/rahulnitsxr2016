@@ -56,6 +56,8 @@ I believe the strongest technical leaders never lose touch with the code. They s
 - **Cloud and delivery:** IBM Cloud, VMware Cloud, CI/CD and Azure DevOps
 - **Quantum systems:** reliability engineering for cloud-delivered quantum services
 
+> **A note on my public GitHub activity:** Most of my engineering work has been carried out within private enterprise repositories, supporting proprietary production infrastructure, internal tooling and mission-critical systems. Due to intellectual property, security and confidentiality obligations, that work is not publicly accessible. This profile therefore represents only the public-facing portion of my engineering journey.
+
 ## Professional journey
 
 | Organisation | Role |
