@@ -56,20 +56,14 @@ I believe the strongest technical leaders never lose touch with the code. They s
 - **Cloud and delivery:** IBM Cloud, VMware Cloud, CI/CD and Azure DevOps
 - **Quantum systems:** reliability engineering for cloud-delivered quantum services
 
-## Selected work
-
-- **[GoldSRE](https://github.com/rahulnitsxr2016/GoldSRE)** — a curated SRE knowledgebase and collection of engineering resources.
-
-I am building this portfolio around real engineering artefacts: implementations, design notes, reproducible experiments, benchmarks and upstream contributions. The bar is useful work that can be inspected—not activity for its own sake.
-
 ## Professional journey
 
 | | Professional journey | Focus |
 | :--- | :--- | :--- |
-| **IBM Research** | [Global SRE Lead — IBM Quantum](https://research.ibm.com/people/rahul-sharma) · Nov 2023–Present | HPC, quantum and AI infrastructure · SLO governance · Incident command · Automation |
-| **VMware** | Site Reliability Engineer — MTS2 · Jan 2023–Oct 2023 | Failure injection · Auto-remediation · Service reliability |
-| **SITA** | Associate Specialist — SRE · Nov 2021–Jan 2023 | Cloud and on-prem infrastructure · OS patching · CI/CD |
-| **Infosys** | Technology Analyst · Dec 2018–Nov 2021 | DevOps transformation · Docker · Kubernetes · Infosys–NVIDIA CoE |
+| **IBM Research** | [Global SRE Lead — IBM Quantum](https://research.ibm.com/people/rahul-sharma) | HPC, quantum and AI infrastructure · SLO governance · Incident command · Automation |
+| **VMware** | Site Reliability Engineer — MTS2 | Failure injection · Auto-remediation · Service reliability |
+| **SITA** | Associate Specialist — SRE | Cloud and on-prem infrastructure · OS patching · CI/CD |
+| **Infosys** | Technology Analyst | DevOps transformation · Docker · Kubernetes · Infosys–NVIDIA CoE |
 | **NIT Srinagar** | B.Tech, Electronics and Communication Engineering | Engineering foundations |
 
 [Full professional experience on LinkedIn](https://www.linkedin.com/in/rahul-sharma-118207155/)
@@ -77,6 +71,18 @@ I am building this portfolio around real engineering artefacts: implementations,
 ## Professional certification
 
 ![IBM Certified](https://img.shields.io/badge/IBM%20Certified-Professional%20SRE%20Cloud%20v2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
+
+### Certifications of interest
+
+| Track | Target certification |
+| :--- | :--- |
+| Cloud-native infrastructure | Certified Kubernetes Administrator (CKA) · Certified Kubernetes Security Specialist (CKS) |
+| Cloud architecture | AWS Certified Solutions Architect – Professional · Google Cloud Professional Cloud Architect |
+| Reliability & DevOps | Google Cloud Professional Cloud DevOps Engineer |
+| AI infrastructure | NVIDIA Certified Professional: AI Infrastructure (NCP-AII) |
+| Security | Certified Cloud Security Professional (CCSP) |
+
+*These are prospective certifications, not credentials currently held.*
 
 ## Questions I'm exploring
 
