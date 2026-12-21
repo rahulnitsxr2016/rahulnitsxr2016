@@ -58,23 +58,21 @@ I believe the strongest technical leaders never lose touch with the code. They s
 
 ## Professional journey
 
-| | Professional journey | Focus |
-| :--- | :--- | :--- |
-| **IBM Research** | [Global SRE Lead — IBM Quantum](https://research.ibm.com/people/rahul-sharma) | HPC, quantum and AI infrastructure · SLO governance · Incident command · Automation |
-| **VMware** | Site Reliability Engineer — MTS2 | Failure injection · Auto-remediation · Service reliability |
-| **SITA** | Associate Specialist — SRE | Cloud and on-prem infrastructure · OS patching · CI/CD |
-| **Infosys** | Technology Analyst | DevOps transformation · Docker · Kubernetes · Infosys–NVIDIA CoE |
-| **NIT Srinagar** | B.Tech, Electronics and Communication Engineering | Engineering foundations |
+| Organisation | Role |
+| :--- | :--- |
+| **IBM Research** | [Global SRE Lead — IBM Quantum](https://research.ibm.com/people/rahul-sharma) |
+| **VMware** | Site Reliability Engineer — MTS2 |
+| **SITA** | Associate Specialist — SRE |
+| **Infosys** | Technology Analyst |
+| **NIT Srinagar** | B.Tech, Electronics and Communication Engineering |
 
 [Full professional experience on LinkedIn](https://www.linkedin.com/in/rahul-sharma-118207155/)
 
-## Professional certification
+## Professional certifications
 
 ![IBM Certified](https://img.shields.io/badge/IBM%20Certified-Professional%20SRE%20Cloud%20v2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 
-### Certification roadmap
-
-| Track | Target certification |
+| Track | Certification |
 | :--- | :--- |
 | Cloud-native infrastructure | Certified Kubernetes Administrator (CKA) · Certified Kubernetes Security Specialist (CKS) |
 | Cloud architecture | AWS Certified Solutions Architect – Professional · Google Cloud Professional Cloud Architect |
