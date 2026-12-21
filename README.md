@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul%20Sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-sharma-118207155/)
 [![IBM Research](https://img.shields.io/badge/IBM-Research%20Profile-052FAD?style=for-the-badge&logo=ibm&logoColor=white)](https://research.ibm.com/people/rahul-sharma)
 [![Focus](https://img.shields.io/badge/FOCUS-Distributed%20Systems-2563EB?style=for-the-badge)](#domains-i-work-across)
-[![Building](https://img.shields.io/badge/BUILDING-AI%20%26%20Infrastructure-0F766E?style=for-the-badge)](#questions-im-exploring)
+[![Building](https://img.shields.io/badge/BUILDING-Quantum%20%7C%20AI%20%7C%20HPC%20%7C%20Infrastructure-0F766E?style=for-the-badge)](#questions-im-exploring)
 
 </div>
 
@@ -72,7 +72,7 @@ I believe the strongest technical leaders never lose touch with the code. They s
 
 ![IBM Certified](https://img.shields.io/badge/IBM%20Certified-Professional%20SRE%20Cloud%20v2-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
 
-### Certifications of interest
+### Certification roadmap
 
 | Track | Target certification |
 | :--- | :--- |
@@ -81,8 +81,6 @@ I believe the strongest technical leaders never lose touch with the code. They s
 | Reliability & DevOps | Google Cloud Professional Cloud DevOps Engineer |
 | AI infrastructure | NVIDIA Certified Professional: AI Infrastructure (NCP-AII) |
 | Security | Certified Cloud Security Professional (CCSP) |
-
-*These are prospective certifications, not credentials currently held.*
 
 ## Questions I'm exploring
 
