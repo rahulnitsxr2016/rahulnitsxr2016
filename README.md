@@ -1,9 +1,18 @@
-# Rahul Sharma
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,45:172554,100:0F766E&text=RAHUL%20SHARMA&fontColor=F8FAFC&fontSize=48&fontAlignY=38&desc=CODE%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20RELIABILITY&descAlignY=58&descSize=16&animation=fadeIn" alt="Rahul Sharma — Code, Systems, Reliability" />
 
 ### Code-first engineer. Systems thinker. Reliability leader.
 
-**Global SRE Lead — IBM Quantum**  
-Distributed Systems · Platform Engineering · Cloud-Native Infrastructure · AI Systems
+**Global SRE Lead — IBM Quantum**
+
+[![GitHub](https://img.shields.io/badge/GitHub-rahulnitsxr2016-181717?style=for-the-badge&logo=github)](https://github.com/rahulnitsxr2016)
+[![Focus](https://img.shields.io/badge/FOCUS-Distributed%20Systems-2563EB?style=for-the-badge)](#domains-i-work-across)
+[![Building](https://img.shields.io/badge/BUILDING-AI%20%26%20Infrastructure-0F766E?style=for-the-badge)](#questions-im-exploring)
+
+</div>
+
+---
 
 I am an engineer by instinct and a reliability leader by responsibility.
 
@@ -14,6 +23,23 @@ That instinct scales from a function to a fleet.
 I work on the difficult intersection of **software engineering, distributed systems and production reliability**—where concurrency, partial failure, dependency graphs, capacity constraints and human decisions meet. My focus is not simply keeping systems alive. It is engineering platforms whose behaviour can be reasoned about, whose failure modes are understood, and whose reliability improves as they scale.
 
 I believe the strongest technical leaders never lose touch with the code. They set direction, challenge architecture, raise engineering standards and stay close enough to implementation to know when the elegant diagram and the running system disagree.
+
+<div align="center">
+
+## &lt; Engineering telemetry /&gt;
+
+<a href="https://github.com/rahulnitsxr2016">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rahulnitsxr2016&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
+</a>
+<a href="https://github.com/rahulnitsxr2016">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahulnitsxr2016&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+</a>
+
+<a href="https://github.com/rahulnitsxr2016">
+  <img width="70%" src="https://streak-stats.demolab.com?user=rahulnitsxr2016&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</a>
+
+</div>
 
 ---
 
@@ -30,6 +56,12 @@ I believe the strongest technical leaders never lose touch with the code. They s
 **Engineering leadership is leverage.** The goal is to make the whole engineering system better: stronger technical decisions, sharper feedback loops, repeatable practices and teams that can operate without heroics.
 
 ## Domains I work across
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=go,python,java,cpp,bash,linux,kubernetes,docker,terraform,prometheus,grafana,github,git&perline=7" alt="Technology stack icons" />
+
+</div>
 
 - **Distributed systems:** fault tolerance, service boundaries, consistency, resilience and scalability
 - **Site reliability engineering:** SLOs, error budgets, incident command, capacity and operational readiness
@@ -65,6 +97,10 @@ I am building this portfolio around real engineering artefacts: implementations,
 
 I enjoy hard technical problems, deep debugging, architecture that survives contact with production, and code that makes the next engineer's job easier.
 
----
+<div align="center">
 
-*Views and personal projects are my own and do not represent my employer.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0F766E,55:172554,100:0B1020" alt="" />
+
+<sub>Views and personal projects are my own and do not represent my employer.</sub>
+
+</div>
