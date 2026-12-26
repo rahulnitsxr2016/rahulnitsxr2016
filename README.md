@@ -94,7 +94,7 @@ I believe the strongest technical leaders never lose touch with the code. They s
 
 > Understand the machine. Respect the failure modes. Make the system simpler to reason about.
 
-I enjoy hard technical problems, deep debugging, architecture that survives contact with production, and code that makes the next engineer's job easier.
+I enjoy hard technical problems, deep debugging , architecture that survives contact with production, and code that makes the next engineer's job easier.
 
 <div align="center">
 
